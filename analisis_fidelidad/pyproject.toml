@@ -1,0 +1,14 @@
+[project]
+name = "pyanalysis"
+version = "0.1.0"
+description = "Análisis de la fidelidad léxica de las traducciones de las Geórgicas (G. 4) a partir del atributo @cert de un corpus TEI-XML: estadísticas y figuras"
+readme = "README_analisis_fidelidad.md"
+license = "GPL-3.0-or-later"
+authors = [{ name = "Nicolás Vaughan", email = "nicolasvaughan@proton.me" }]
+requires-python = ">=3.14"
+dependencies = [
+    "lxml>=6.0.2",
+    "matplotlib>=3.10.8",
+    "pandas>=3.0.2",
+    "seaborn>=0.13.2",
+]

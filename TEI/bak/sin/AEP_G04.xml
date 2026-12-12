@@ -1,0 +1,899 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="schema/out/tei-nv-v.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="schema/out/tei-nv-v.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Geórgicas</title>
+        <author>Virgilio</author>
+        <editor role="translator" xml:id="AEP">
+          Aurelio Espinosa Pólit
+        </editor>
+      </titleStmt>
+      <publicationStmt>
+        <p>
+          Editado por 
+          <persName xml:id="NVC">
+            Nicolás Vaughan
+          </persName>
+          para edición electrónica
+          <date>2025</date>.
+        </p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct xml:id="RBNGV">
+          <monogr>
+            <author>
+              Virgilio
+            </author>
+            <author role="traductor">
+              Virgilio en verso castellano:
+              Bucólicas, Geórgicas, Eneida
+            </author>
+            <title xml:lang="es">
+              Geórgicas
+            </title>
+            <imprint>
+              <pubPlace>Olmeca (México)</pubPlace>
+              <publisher>
+                Jus
+              </publisher>
+              <date>1963</date>
+            </imprint>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text xml:lang="es">
+    <body>
+      <div n="4">
+        
+        <!--  ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!--  ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!--  ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!-- inicio fragmento vv. 4.281-4.314 -->
+        <l resp="#AEP" xml:id="jcg_fj1_q2c"
+          source="#d1e956" corresp="281"
+          ana="#ln">
+          <seg cert="9">
+            Mas si
+          </seg> 
+          <seg cert="2" 
+            ana="#add"
+            subana="#AdjP">
+            algún día
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="bfp_2j1_q2c"
+          source="#d1e956" corresp="281">
+          <seg cert="9">
+            se llegase a perder súbitamente
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="hfk_2j1_q2c"
+          source="#d1e956 #d1e959" corresp="281 282">
+          <seg cert="9">
+            la especie toda,
+          </seg>
+          <gap ana="#C"
+            cert="8" 
+            source="#m3k_crd_q2c"
+            orig="nec"
+            quantity="1"/> 
+          <seg cert="9">
+            sin tenerse a mano
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="vjc_2j1_q2c"
+          source="#d1e959" corresp="282">
+          <gap source="#m4v_xqd_q2c"
+            ana="#C"
+            cert="3"
+            quantity="1"
+            orig="genus"/> 
+          <seg cert="9">
+            de dónde levantar 
+            estirpe nueva,
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="uby_dj1_q2c"
+          source="#d1e962 #d1e965" corresp="283 284">
+          <gap source="#gvt_grd_q2c"
+            quantity="1"
+            ana="#C"
+            cert="8"
+            orig="et"/> 
+          <seg cert="9">
+            tiempo es de revelar el
+          </seg>
+          <seg cert="5" 
+            source="#psg_p3x_q2c" 
+            ana="#sema">
+            gran
+          </seg>
+          <seg cert="9" ana="#sint">
+            invento
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="fzt_dj1_q2c"
+          source="#d1e962 #d1e965" corresp="283 284">
+          <seg cert="9">
+            del árcade pastor,
+          </seg> 
+          <gap ana="#C"
+            quantity="1"
+            source="#sq1_yrd_q2c"
+            cert="8"
+            orig="-que"/>
+          <seg cert="9">
+            de cómo
+          </seg> 
+          <seg cert="5" ana="#sint">
+            pueden
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="x4l_dj1_q2c"
+          source="#d1e965" corresp="284">
+          <seg cert="9">
+            de la sangre corrupta de novillos
+          </seg>
+          <gap source="#s4l_dsd_q2c"
+            ana="#AdjP"
+            quantity="1"
+            cert="0"
+            orig="caesis"/> 
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="lxc_dj1_q2c"
+          source="#d1e968 #d1e971" corresp="285 286">
+          <seg cert="9" ana="#sem">
+            nacer
+          </seg> 
+          <seg cert="9">
+            abejas.
+          </seg>
+          <seg cert="9">
+            Al primer origen
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="tpt_cj1_q2c"
+          source="#d1e971" corresp="286">
+          <seg xml:id="mpk_1v4_q2c" 
+            cert="0" 
+            ana="#add" 
+            subana="#PP"
+            synch="#mvz_x54_q2c">
+            de este portento
+          </seg>
+          <seg cert="3"
+            source="#xrn_lmf_r2c">
+            remontarme quiero.
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="yxp_cj1_q2c"
+          source="#d1e975 #d1e978" corresp="287 288">
+          <seg cert="9">
+            Pues donde vive el pueblo venturoso
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="ilm_cj1_q2c"
+          source="#d1e975 #d1e978" corresp="287 288">
+          <seg cert="9">
+            de la pelea Cánope,
+          </seg> 
+          <seg cert="9" source="#ll3_wp3_q2c">
+            surcando
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="nj2_cj1_q2c"
+          source="#d1e978 #d1e981" corresp="288 289">
+          <seg cert="9">
+            el Nilo 
+          </seg>
+          <seg cert="9" source="#nmn_1q3_q2c">
+            desbordado
+          </seg> 
+          <seg cert="9" source="#srp_cq3_q2c">
+            en su campiña
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="qwz_bj1_q2c"
+          source="#d1e981 #d1e984" corresp="289 290">
+          <seg cert="9">
+            en pintadas canoas,
+          </seg>
+          <seg cert="9">
+            y en
+          </seg> 
+          <seg cert="4" 
+            ana="#add"
+            subana="#NP">
+            la tierra
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="rqw_bj1_q2c"
+          source="#d1e984" corresp="290">
+          <seg cert="9">
+            donde,
+          </seg> 
+          <seg cert="5" ana="#sem">
+            cerca 
+          </seg>
+          <seg cert="9">
+            de Persia
+          </seg> 
+          <seg cert="8" ana="#sem">
+            que usa aljaba,
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="l1q_bj1_q2c"
+          source="#d1e987" corresp="291">
+          <seg cert="0" 
+            ana="#add"
+            subana="#S">
+            se estrecha el río,
+          </seg>
+          <seg cert="9">
+            y con su negro limo
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="tzk_bj1_q2c"
+          source="#d1e987" corresp="291">
+          <seg cert="9">
+            el verdeante Egipto fertiliza,
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="azh_bj1_q2c"
+          source="#d1e993" corresp="292">
+          <seg cert="9">
+            y en 
+          </seg> 
+          <seg cert="3" 
+            ana="#add"
+            subana="#NP">
+            la región
+          </seg> 
+          <seg cert="9">
+            donde
+          </seg>
+          <seg cert="9">
+            por siete bocas
+          </seg>
+          <gap source="#d45_bnk_q2c"
+            cert="0" 
+            quantity="1"
+            ana="#AdjP"
+            select="diversa"/> 
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="c32_bj1_q2c"
+          source="#d1e993" corresp="292">
+          <seg cert="9">
+            precipita
+          </seg>
+          <seg ana="#add"
+            cert="0"
+            subana="#NP">
+            sus ondas
+          </seg>
+          <seg cert="8"
+            ana="#sint">
+            que han bajado
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="jmz_1j1_q2c"
+          source="#d1e1000" corresp="293">
+          <seg cert="9">
+            desde
+          </seg> 
+          <seg cert="0" 
+            ana="#add"
+            subana="#NP">
+            el confín de
+          </seg> 
+          <seg cert="9">
+            los tostados
+          </seg> 
+          <seg cert="5" ana="#sem">
+            Indos,
+          </seg>
+        </l>
+        
+        
+        <l corresp="294" resp="#AEP" 
+          source="#d1e1006" 
+          xml:id="t5t_z31_q2c">
+          <seg cert="5">
+            todos
+          </seg> 
+          <gap ana="#NP" 
+            cert="0" 
+            orig="regio"
+            quantity="1"
+            source="#s1z_qnk_q2c"/> 
+          <seg cert="9">
+            en esta práctica
+          </seg> 
+          <seg cert="9">
+            confían
+          </seg> 
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="sw4_z31_q2c"
+          source="#d1e1006" corresp="294">
+          <seg cert="5" ana="#sem">
+            como en única fuente de esperanza.
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="sw4_z31_ab9"
+          source="#d1e1009"
+          corresp="295">
+          <seg cert="9">
+            Sitio angosto,
+          </seg> 
+          <seg cert="7" ana="#sem">
+            a su fin
+          </seg>
+          <seg cert="9">
+            acomodado
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="e2h_xvf_s2c"
+          source="#d1e1012"
+          corresp="296">
+          <seg cert="9">
+            se elige, y se lo cierra con las tejas
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="uhh_zwf_s2c"
+          source="#d1e1012 #d1e1015"
+          corresp="296 297">
+          <seg cert="9">
+            de un cobertizo y cuatro estrechos muros.
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="rmf_1xf_s2c"
+          source="#d1e1018"
+          corresp="298">
+          <seg cert="9">
+            Cuatro ventanas
+          </seg> 
+          <seg cert="0" ana="#sem"
+            source="#ekp_wxf_s2c">
+            a
+          </seg> 
+          <seg cert="9">
+            los cuatro vientos
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="qd5_zwf_s2c"
+          source="#d1e1015 d1e1018"
+          corresp="297 298">
+          <seg cert="9">
+            en ellos
+          </seg> 
+         <seg cert="7"
+           source="#gc3_vzf_s2c"
+           orig="addunt">
+           se abren,
+         </seg> 
+          <seg cert="9">
+            con la luz oblicua.
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="hhm_1xf_s2c"
+          source="#d1e1022"
+          corresp="299">
+          <gap cert="7"
+            source="#o4m_xzf_s2c"
+            orig="tum"
+            quantity="1"
+            ana="#C"/> 
+          <seg cert="9">
+            Un novillo se busca que en la frente
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="iff_bxf_s2c"
+          source="#d1e1022"
+          corresp="299">
+          <seg cert="9">
+            cuernos lleve encorvados de dos años,
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="g4k_bxf_s2c"
+          source="#d1e1025 #d1e1028"
+          corresp="300 301">
+          <seg cert="9">
+            y, por más que resista, 
+          </seg>
+          <seg cert="7" ana="#sem">
+            se le cosen
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="anq_bxf_s2c"
+          source="#d1e1028"
+          corresp="301">
+          <seg cert="8" ana="#semd">
+            boca
+          </seg> 
+          <seg cert="9">
+            y narices 
+            sin dejarle aliento.
+          </seg>
+          <note>
+            AEP separa "spiritus oris" 
+            (el aliento de su boca)
+            en dos conceptos.
+          </note>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="r55_bxf_s2c"
+          source="#d1e1028"
+          corresp="301">
+          <seg cert="9">
+            A golpes se le mata,
+          </seg> 
+          <seg cert="9" ana="#sint">
+            se magulla
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="qs1_cxf_s2c"
+          source="#d1e1031"
+          corresp="302">
+          <seg cert="7" ana="#met">
+            el interior
+          </seg> 
+          <seg cert="9">
+            bajo la piel intacta.
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="g3f_cxf_s2c"
+          source="#d1e1034"
+          corresp="303">
+          <seg cert="9">
+            Así
+          </seg>
+          <seg cert="7" ana="#met #add">
+            molido
+          </seg>
+          <seg cert="9">
+            se le deja entonces
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="lmk_cxf_s2c"
+          source="#d1e1034"
+          corresp="303">
+          <seg cert="9">
+            en la cerrada
+          </seg> 
+          <seg cert="7" ana="#sem">
+            cámara
+          </seg>
+          <seg cert="7">
+            tendido
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="ivv_dxf_s2c"
+          source="#d1e1037"
+          corresp="304">
+          <seg cert="9">
+            sobre ramojo de tomillo y
+          </seg> 
+          <seg cert="8" ana="#sem"
+            source="#dyq_z2g_s2c"
+            orig="casias">
+            dafne
+          </seg>
+          <note>
+            "Dafne" es laurel.
+          </note>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="ksb_2xf_s2c"
+          source="#d1e1037 d1e1031"
+          corresp="304 305">
+          <seg cert="9">
+            recién cortado.
+          </seg>
+          <seg cert="7" ana="#sem">
+            Todo
+          </seg> 
+          <seg cert="9">
+            se hace al tiempo
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="m2g_2xf_s2c"
+          source="#d1e1041"
+          corresp="305">
+          <seg cert="9">
+            en que rizan los Céfiros las ondas
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="b2m_2xf_s2c"
+          source="#d1e1044"
+          corresp="306">
+          <seg cert="9">
+            antes que 
+          </seg>
+          <seg cert="6" ana="#sem">
+            nuevas flores
+          </seg> 
+          <seg cert="9">
+            arrebolen
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="gfq_2xf_s2c"
+          source="#d1e1044 #d1e1047"
+          corresp="306 307">
+          <seg cert="9">
+            los prados, 
+            y que cuelgue de las vigas
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="lvv_2xf_s2c"
+          source="#d1e1047"
+          corresp="307">
+          <seg cert="9">
+            su nido la cantora golondrina.
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="flz_2xf_s2c"
+          source="#d1e1050"
+          corresp="308">
+          <seg cert="9">
+            El humor entretanto se calienta
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="sb2_fxf_s2c"
+          source="#d1e1050"
+          corresp="308">
+          <seg cert="9">
+            en los molidos huesos
+          </seg> 
+          <seg cert="5" ana="#sem #rep"
+            orig="aestuat"
+            source="#xz4_sgg_s2c">
+            fermentando,
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="j4h_fxf_s2c"
+          source="#d1e1053 #d1e1060"
+          corresp="309 311">
+          <seg cert="9">
+            y
+          </seg> 
+          <seg cert="6" ana="#sem">
+            extraña
+          </seg> 
+          <seg cert="9" ana="#sem">
+            enjambrazón de animalillos
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="ktm_fxf_s2c"
+          source="#d1e1060"
+          corresp="311">
+          <seg cert="9">
+            se ve estallar en vivido
+          </seg>
+          <seg cert="3" 
+            ana="#add"
+            subana="#NP">
+            hormiguero,
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="zkq_fxf_s2c"
+          source="#d1e1056"
+          corresp="310">
+          <seg cert="9">
+            sin patas al principio, luego alados
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="q1v_fxf_s2c"
+          source="#d1e1056"
+          corresp="310">
+          <seg cert="9">
+            con estridente 
+          </seg>
+          <seg cert="2" 
+            ana="#add"
+            subana="#NP">
+            vuelo que rebulle,
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="otc_gxf_s2c"
+          source="#d1e1060"
+          corresp="311">
+          <seg cert="5"
+            ana="#sem"
+            source="#wwg_llg_s2c">
+            poco a poco 
+          </seg> 
+          <seg cert="7" ana="#sem">
+            en
+          </seg>
+          <seg cert="9">
+            el aire
+          </seg> 
+          <seg cert="7" ana="#sem">
+            se sostiene
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="j2q_gxf_s2c"
+          source="#d1e1063 #d1e1066"
+          corresp="312 313">
+          <seg cert="9">
+            y al fin revienta,
+          </seg> 
+          <seg cert="9">
+            cual
+          </seg> 
+          <seg cert="5" ana="#sem">
+            hirvientes
+          </seg>
+          <seg cert="9">
+            gotas
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="jzt_gxf_s2c"
+          source="#d1e1063"
+          corresp="312">
+          <seg cert="7" ana="#sem">
+            de tempestad
+          </seg> 
+          <seg cert="9">
+            de estío, o
+          </seg>
+          <seg cert="8" ana="#rep">
+            cual
+          </seg> 
+          <seg cert="7" ana="#sem">
+            la lluvia
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="rm1_hxf_s2c"
+          source="#d1e1066 #d1e1069 "
+          corresp="313 314">
+          <seg cert="9">
+            de flechas
+          </seg>
+          <seg cert="9">
+            con que el Parto
+            en sus combates
+          </seg>
+        </l>
+        
+        
+        <l resp="#AEP" xml:id="u33_hxf_s2c"
+          source="#d1e1069"
+          corresp="314">
+          <seg cert="8">
+            con leve escaramuza
+          </seg> 
+          <seg cert="9">
+            inicia el choque.
+          </seg>
+        </l>
+        
+        
+        
+        
+        <!-- fin fragmento vv. 4.281-4.316 -->
+        <!-- ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        <!-- ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        <!-- ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        
+        
+        
+        <!-- ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!-- ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!-- ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!-- inicio fragmento vvv. 4.511-515 -->
+        
+        <l resp="#AEP" xml:id="adg_lmf_p2c"
+          source="#d1e1706 #d1e1709" 
+          corresp="511 512"
+          ana="#ln">
+          <seg cert="7" ana="#sint">
+            <!-- qualis... queritur -->
+            Cual se lastima
+          </seg>
+          <gap cert="0"
+            quantity="1"
+            source="#dds_sjf_p2c"
+            orig="maerens"
+            ana="#AdjP"
+          />
+        </l>
+        
+        <l resp="#AEP" xml:id="m52_4mf_p2c"
+          source="#d1e1706" corresp="511">
+          <seg cert="7" ana="#sem">
+            <!-- no es un nombre propio -->
+            Filomela,
+          </seg>
+          <seg cert="9">
+            a la sombra de los álamos,
+          </seg>
+        </l>
+        
+        <l resp="#AEP" xml:id="ft2_pmf_p2c"
+          source="#d1e1709" corresp="512">
+          <seg cert="9">
+            de sus polluelos,
+          </seg>
+          <gap source="#r4f_zjf_p2c"
+            quantity="1"
+            ana="#AdjP"
+            cert="0"
+            orig="amissos"/> 
+          <seg cert="9">
+            que,
+          </seg> 
+          <seg cert="5" 
+            source="#szr_2pf_p2c"
+            orig="observans">
+            tras largo acecho,
+          </seg>
+        </l>
+        
+        <l resp="#AEP" xml:id="th3_pmf_p2c"
+          source="#d1e1709 #d1e1712" corresp="512 513">
+          <seg cert="9">
+            implumes el labriego incompasivo
+          </seg>
+        </l>
+        
+        <l resp="#AEP" xml:id="ztl_pmf_p2c"
+          source="#d1e1715" corresp="514">
+          <seg cert="9">
+            llora
+          </seg>
+          <gap source="#jl3_g4f_p2c"
+            quantity="1"
+            cert="0"
+            orig="sedens"
+            ana="#AdjP"/> 
+          <seg cert="9">
+            desde la rama,
+          </seg>
+          <seg cert="6" 
+            ana="#sint #sem"
+            source="#u3j_bpf_p2c">
+            <!-- integrat -->
+            y renovando
+          </seg>
+        </l>
+        
+        <l resp="#AEP" xml:id="fdq_pmf_p2c"
+          source="#d1e1715 #d1e1719" 
+          corresp="514 515">
+          <seg cert="9">
+            sus endechas
+          </seg> 
+          <seg ana="#add"
+            cert="0"
+            subana="#AdvP">
+            sin tregua,
+          </seg>
+          <seg cert="9">
+            tristes
+          </seg> 
+          <seg cert="4" 
+            source="#prg_w4f_p2c"
+            orig="questibus">
+            sones
+          </seg>
+        </l>
+        
+        <l resp="#AEP" xml:id="pxw_rmf_p2c"
+          source="#d1e1719" corresp="515">
+            <seg cert="6" source="#qd2_wkf_p2c"
+              orig="implet">
+              esparce
+            </seg> 
+           <seg cert="9">
+             por los ámbitos distantes
+           </seg>
+        </l>
+        
+        <!-- fin fragmento  vv. 4.511-515 -->
+        <!--  ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        <!--  ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        <!--  ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+      </div>
+    </body>
+  </text>
+</TEI>

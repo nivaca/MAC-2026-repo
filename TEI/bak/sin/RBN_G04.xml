@@ -1,0 +1,584 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="schema/out/tei-nv-v.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="schema/out/tei-nv-v.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Geórgicas</title>
+        <author>Virgilio</author>
+        <editor role="translator" xml:id="RBN">
+          Rubén Bonifaz Nuño
+        </editor>
+      </titleStmt>
+      <publicationStmt>
+        <p>
+          Editado por 
+          <persName xml:id="NVC">
+            Nicolás Vaughan
+          </persName>
+          para edición electrónica
+          <date>2025</date>.
+        </p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct xml:id="RBNGV">
+          <monogr>
+            <author>
+              Virgilio
+            </author>
+            <author role="traductor">
+              Rubén Bonifaz Nuño
+            </author>
+            <title xml:lang="es">
+              Geórgicas
+            </title>
+            <imprint>
+              <pubPlace>México D. F.</pubPlace>
+              <publisher>
+                UNAM
+              </publisher>
+              <date>1963</date>
+            </imprint>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text xml:lang="es">
+    <body>
+      <div n="4">
+        <!--  ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!--  ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!--  ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!-- inicio fragmento vv. 4.281-4.294 -->
+        <l resp="#RNB" xml:id="c5y_3y5_r2c"
+          source="#d1e956"
+          corresp="281"
+          ana="#ln">
+          <seg cert="9">
+            Mas si toda la prole a alguno
+          </seg> 
+          <seg cert="8" ana="#sint">
+            falta
+          </seg> 
+          <seg cert="9">
+            de súbito
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="kgf_ky5_r2c"
+          source="#d1e959"
+          corresp="282">
+          <seg cert="9">
+            y no
+          </seg>
+          <seg cert="8" ana="#sint">
+            tiene
+          </seg> 
+          <seg cert="9">
+            con qué renovar
+          </seg> 
+          <seg cert="7" ana="#sem">
+            de un tronco nuevo
+          </seg> 
+          <seg cert="9">
+            el linaje,
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="sjy_ky5_r2c"
+          source="#d1e962"
+          corresp="283">
+          <seg cert="9">
+            tiempo es de que
+          </seg> 
+          <seg cert="9" ana="#sint">
+            el memorable invento
+          </seg> 
+          <seg cert="9">
+            del Arcadio maestro
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="usj_ly5_r2c"
+          source="#d1e965"
+          corresp="284">
+          <seg cert="9">
+            explique, y de qué modo, a menudo,
+            de
+          </seg> 
+          <seg cert="8" ana="#semd">
+            inmolados
+          </seg> 
+          <seg cert="9">
+            novillos
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="kc4_ly5_r2c"
+          source="#d1e968"
+          corresp="285">
+          <seg cert="9">
+            la sangre corrupta
+          </seg> 
+          <seg cert="8" ana="#sem">
+            crió
+          </seg> 
+          <seg cert="9">
+            abejas.
+          </seg>
+          <seg cert="9">
+            Por extenso, la fama
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="gr5_ly5_r2c"
+          source="#d1e971"
+          corresp="286">
+          <seg cert="9">
+            toda expondré, 
+            regresando desde su origen primero.
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="bwy_ly5_r2c"
+          source="#d1e975"
+          corresp="287">
+          <seg cert="9">
+            Pues donde la gente afortunada 
+            del Peleo Canope
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="w22_my5_r2c"
+          source="#d1e988"
+          corresp="288">
+          <seg cert="8" ana="#sem">
+            mora junto
+          </seg> 
+          <seg cert="9">
+            al Nilo,
+          </seg>
+          <seg cert="8" ana="#sem">
+            estancado cuando crecen sus aguas,
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="yth_my5_r2c"
+          source="#d1e981"
+          corresp="289">
+          <seg cert="9">
+            y es conducida en torno a sus campos 
+            por pintadas barquillas,
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="gml_my5_r2c"
+          source="#d1e984"
+          corresp="290">
+          <seg cert="9">
+            y donde
+          </seg> 
+          <seg cert="7" ana="#sem">
+            amaga
+          </seg> 
+          <seg cert="9">
+            la vecindad de Persia armada de aljabas,
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="acr_my5_r2c"
+          source="#d1e987"
+          corresp="291">
+          <seg cert="9">
+            y al verde Egipto con negra arena fecunda
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="ny5_my5_r2c"
+          source="#d1e993"
+          corresp="292">
+          <seg cert="9">
+            y rodando 
+            hacia siete bocas diversas discurre
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="cm1_ny5_r2c"
+          source="#d1e1000"
+          corresp="293">
+          <seg cert="9">
+            el río, desde los
+          </seg> 
+          <seg cert="5" ana="#sem">
+            Indios
+          </seg> 
+          <seg cert="9">
+            colorados venido,
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="yxf_ny5_r2c"
+          source="#d1e1006"
+          corresp="294">
+          <seg cert="9">
+            toda la región cifra la cierta salvación 
+            en este arte:
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="an5_bc3_s2c"
+          source="#d1e1009"
+          corresp="295">
+          <seg cert="9">
+            primero un exiguo, y para ese 
+          </seg>
+          <seg cert="8">
+            mismo fin 
+          </seg>
+          <seg cert="9">
+            reducido,
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="iqt_2h3_s2c"
+          source="#d1e1012"
+          corresp="296">
+          <seg cert="9">
+            lugar se elige. Éste lo cierran con la teja de un techo
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="d13_gh3_s2c"
+          source="#d1e1012 #d1e1015"
+          corresp="296 297">
+          <seg cert="9">
+            angosto y estrechas paredes, y cuatro ventanas
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="wvl_gh3_s2c"
+          source="#d1e1015 #d1e1018"
+          corresp="297 298">
+          <seg cert="9">
+            con luz oblicua, a los cuatro vientos, le añaden.
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="a3j_hh3_s2c"
+          source="#d1e1022"
+          corresp="299">
+          <seg cert="9">
+            Un ternero, 
+            que en su frente de dos años 
+            corve ya cuernos,
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="qlq_gh3_s2c"
+          source="#d1e1022 #d1e1025"
+          corresp="299 300">
+          <seg cert="9">
+            búscase entonces; 
+            se obstruyen su doble nariz y el aliento
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="w3n_hh3_s2c"
+          source="#d1e1028"
+          corresp="301">
+          <seg cert="9">
+            de su boca; por más que resista, 
+            y, muerto, a golpes
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="ohx_hh3_s2c"
+          source="#d1e1031"
+          corresp="302">
+          <seg cert="9">
+            se le ablandan bajo la íntegra piel 
+            las entrañas tundidas.
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="lhb_3h3_s2c"
+          source="#d1e1034"
+          corresp="303">
+          <seg cert="9">
+            Así, puesto en cerrado, 
+            lo dejan, y fragmentos de ramas
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="vfg_3h3_s2c"
+          source="#d1e1037"
+          corresp="304">
+          <seg cert="9">
+            bajo sus costillas ponen,
+            tomillo y casias recientes.
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="vvj_3h3_s2c"
+          source="#d1e1041"
+          corresp="305">
+          <seg cert="9">
+            Se hace esto cuando primero 
+            las ondas impelen los Céfiros,
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="kb4_3h3_s2c"
+          source="#d1e1044"
+          corresp="306">
+          <seg cert="9">
+            antes que los prados rojeen 
+            con nuevos colores, y antes
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="rpr_3h3_s2c"
+          source="#d1e1047"
+          corresp="307">
+          <seg cert="9">
+            que la golondrina 
+          </seg>
+          <seg cert="8" ana="#id">
+            gárrula
+          </seg> 
+          <seg cert="9">
+            cuelgue su nido en las vigas.
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="pcv_3h3_s2c"
+          source="#d1e1050 #d1e1053"
+          corresp="308 309">
+          <seg cert="9">
+            Entre tanto, un tibio
+          </seg> 
+          <seg cert="8" ana="#id">
+            humor 
+          </seg>
+          <seg cert="5" ana="#sem"
+            source="#xz4_sgg_s2c"
+            orig="aestuat">
+            fermenta
+          </seg>
+          <seg cert="9">
+            en los tiernos
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="awy_3h3_s2c"
+          source="#d1e1053"
+          corresp="309">
+          <seg cert="9">
+            huesos, y de modo maravilloso
+            han de verse animales
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="uxw_zh3_s2c"
+          source="#d1e1056"
+          corresp="310">
+          <seg cert="9">
+            que, truncos de pies primero,
+            luego con
+          </seg> 
+          <seg cert="8" ana="#met">
+            alas 
+          </seg>
+          <seg cert="9">
+            chirriantes
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="vyj_j33_s2c"
+          source="#d1e1060"
+          corresp="311">
+          <seg cert="8" ana="#sem #id">
+            se mezclan,
+          </seg> 
+          <seg cert="9">
+            y más y más
+          </seg> 
+          <seg cert="8" ana="#sem">
+            gozan 
+          </seg>
+          <seg cert="9">
+            el aire ligero,
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="xp4_j33_s2c"
+          source="#d1e1063"
+          corresp="312">
+          <seg cert="9">
+            hasta que, 
+            como lluvia derramada de nubes estivas,
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="tjv_j33_s2c"
+          source="#d1e1066"
+          corresp="313">
+          <seg cert="8" ana="#id">
+            irrumpen,
+          </seg>
+          <seg cert="9">
+            o como saetas desde la cuerda 
+            impelente
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="ml2_k33_s2c"
+          source="#d1e1069"
+          corresp="314">
+          <seg cert="7" ana="#sem">
+            si alguna vez
+          </seg>
+          <seg cert="7" ana="#sem">
+            los falaces
+          </seg> 
+          <seg cert="9">
+            Partos 
+            sus batallas comienzan.
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="j53_qq3_s2c"
+          source="#d1e1069"
+          corresp="315">
+          <seg cert="9">
+            ¿Qué dios, oh Musas, 
+            quién inventó para nosotros este arte?
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="dmn_qq3_s2c"
+          source="#d1e1069"
+          corresp="316">
+          <seg cert="9">
+            ¿Dónde esta nueva experiencia de los hombres
+          </seg>
+          <seg cert="8" ana="#sint">
+            toma 
+          </seg>
+          <seg cert="9">
+            principios?
+          </seg>
+        </l>
+        <!-- fin fragmento vv. 4.281-4.316 -->
+        <!-- ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        <!-- ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        <!-- ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        
+        
+        
+        <!-- ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!-- ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!-- ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!-- inicio fragmento vvv. 4.511-515 -->
+        <l resp="#RNB" xml:id="kjs_4y5_r2c"
+          source="#d1e1706"
+          corresp="511"
+          ana="#ln">
+          <seg cert="9">
+            Como
+          </seg> 
+          <seg cert="8">
+            Filomena,
+          </seg> 
+          <seg cert="9">
+            afligida bajo la sombra de un álamo,
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="n4x_4y5_r2c"
+          source="#d1e1709"
+          corresp="512">
+          <seg cert="9">
+            lamenta sus hijos perdidos 
+            a los que el duro labriego,
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="njc_py5_r2c"
+          source="#d1e1712"
+          corresp="513">
+          <seg cert="9" ana="#sem #sint">
+            acechando,
+          </seg>
+          <seg cert="9">
+            sustrajo implumes del nido.
+            Mas ella
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="lmg_py5_r2c"
+          source="#d1e1715"
+          corresp="514">
+          <seg cert="9">
+            llora en la noche, 
+            y el lúgubre canto posada en la rama
+          </seg>
+        </l>
+        
+        
+        <l resp="#RNB" xml:id="y5t_py5_r2c"
+          source="#d1e1719"
+          corresp="514">
+          <seg cert="9">
+            renueva, 
+            y con tristes quejas llena 
+            el lugar latamente.
+          </seg>
+        </l>
+        <!-- fin fragmento  vv. 4.511-515 -->
+        <!--  ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        <!--  ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        <!--  ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+      </div>
+    </body>
+  </text>
+</TEI>

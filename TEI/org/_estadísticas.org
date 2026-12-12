@@ -1,0 +1,48 @@
+#+STARTUP: showeverything
+#+OPTIONS: toc:nil 
+
+* Análisis de estadísticas
+
+* 1. AEP
+- Número de elementos: 141
+- Promedio: 8.284
+- Desviación estándar: 3.199
+- Varianza: 10.232
+
+* 2. JL
+- Número de elementos: 93
+- Promedio: 9.333
+- Desviación estándar: 2.013
+- Varianza: 4.050
+
+* 3. MAC
+- Número de elementos: 154
+- Promedio: 7.714
+- Desviación estándar: 3.403
+- Varianza: 11.581
+
+* 4. NPC
+- Número de elementos: 126
+- Promedio: 7.143
+- Desviación estándar: 3.642
+- Varianza: 13.265
+
+* 5. PF
+
+- Número de elementos: 125
+- Promedio: 8.752
+- Desviación estándar: 2.697
+- Varianza: 7.274
+
+* 6. RNB
+- Número de elementos: 80
+- Promedio: 9.875
+- Desviación estándar: 0.781
+- Varianza: 0.609
+
+
+# Local Variables:
+# mode: org
+# jinx-languages: "es"
+# End:
+

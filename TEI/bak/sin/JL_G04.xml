@@ -1,0 +1,633 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="schema/out/tei-nv-v.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="schema/out/tei-nv-v.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Georgics</title>
+        <author>Virgilio</author>
+        <editor role="translator" xml:id="JL">
+          Janet Lembke
+        </editor>
+      </titleStmt>
+      <publicationStmt>
+        <p>
+          <date>2025</date>
+        </p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct xml:id="MACOV2ed">
+          <monogr>
+            <author>
+              Virgilio
+            </author>
+            <author role="traductor">
+              Janet Lembke
+            </author>
+            <title>
+              Virgil's Georgics:
+              A New Verse Translation
+              by Janet Lembke
+            </title>
+            <imprint>
+              <pubPlace>New Haven</pubPlace>
+              <publisher>
+                Yale University Press
+              </publisher>
+              <date>2005</date>
+            </imprint>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text xml:lang="en">
+    <body>
+      <div n="4">
+        
+        <!--  ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!--  ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!--  ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!-- inicio fragmento vv. 4.281-4.294 -->
+        <l resp="#JL" xml:id="gmz_v45_r2c"
+          source="#d1e956"
+          corresp="281">
+          <seg cert="9">
+            But if all of someone's stock 
+            has suddenly failed him
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="m3t_z45_r2c"
+          source="#d1e959"
+          corresp="282">
+          <seg cert="9">
+            and he
+          </seg> 
+          <seg cert="7" ana="#sem">
+            knows not
+          </seg> 
+          <seg cert="9">
+            whence
+          </seg> 
+          <seg cert="7" ana="#sem">
+            to call
+          </seg>
+          <seg cert="9">
+            the species back in a new line,
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="tvf_lp5_r2c"
+          source="#d1e962"
+          corresp="283">
+          <seg cert="9">
+            it's
+          </seg> 
+          <seg cert="0" ana="#add"
+            subana="#AdjP">
+            high
+          </seg> 
+          <seg cert="9">
+            time
+          </seg> 
+          <seg cert="8" ana="#sem">
+            to tell
+          </seg> 
+          <seg cert="9">
+            of the Arcadian master's memorable
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="g44_sp5_r2c"
+          source="#d1e962 #d1e965"
+          corresp="283 284">
+          <seg cert="9">
+            discovery and the way in which, 
+            often
+          </seg> 
+          <seg cert="5" ana="#sem"
+            orig="iam" source="#bnw_zp5_r2c">
+            in those days,
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="qqy_bq5_r2c"
+          source="#d1e965 #d1e968"
+          corresp="284 285">
+          <seg cert="9">
+            the rotting blood
+            of a slaughtered 
+          </seg> 
+          <seg cert="7" ana="#semd">
+            ox
+          </seg> 
+          <seg cert="9">
+            has brought forth bees.
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="q2y_jq5_r2c"
+          source="#d1e968 #d1e971"
+          corresp="285 284">
+          <seg cert="9">
+            I shall disclose everything,
+          </seg>
+          <gap source="#swy_mq5_r2c"
+            cert="0" ana="#NP"
+            quantity="1"
+            orig="famam"/> 
+          <seg cert="9">
+            going back to the prime source.
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="c4c_rq5_r2c"
+          source="#d1e975"
+          corresp="287">
+          <seg cert="9">
+            For where
+          </seg> 
+          <seg cert="7" ana="#sem">
+            the blessed
+          </seg> 
+          <seg cert="8">
+            people
+          </seg> 
+          <seg cert="7" ana="#met">
+            of Egyptian
+          </seg> 
+          <seg cert="9">
+            Canopus
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="pwl_2r5_r2c"
+          source="#d1e978"
+          corresp="288">
+          <seg cert="9">
+            dwell by 
+            the still waters of the Nile
+            in 
+          </seg> 
+          <seg cert="0" ana="#add"
+            subana="#NP">
+            springtime
+          </seg> 
+          <seg cert="9">
+            flood
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="jsj_hr5_r2c"
+          source="#d1e981"
+          corresp="289">
+          <seg cert="9">
+            and sail around their fields 
+            in painted papyrus boats,
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="qzd_nr5_r2c"
+          source="#d1e984"
+          corresp="290">
+          <seg cert="9">
+            and where the border of quiver-bearing 
+            Persia presses close,
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="axf_yr5_r2c"
+          source="#d1e993"
+          corresp="292">
+          <seg cert="9">
+            and
+          </seg> 
+          <seg cert="8" ana="#rep">
+            where
+          </seg> 
+          <seg cert="8" ana="#sint">
+            the rushing stream
+          </seg> 
+          <seg cert="9">
+            branches out 
+            in seven different
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="oj2_ks5_r2c"
+          source="#d1e993 #d1e1000"
+          corresp="292 293">
+          <seg cert="9">
+            mouths, 
+            flowing down all the way 
+            from the dark-skinned
+          </seg> 
+          <seg cert="5" ana="#sem">
+            Indians,
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="jgx_ps5_r2c"
+          source="#d1e984"
+          corresp="291">
+          <seg cert="9">
+            and makes green Egypt fruitful
+            with its black mud,
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="ypk_vs5_r2c"
+          source="#d1e1006"
+          corresp="294">
+          <seg cert="9">
+            the entire region entrusts its sure 
+            prosperity to this art.
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="ldb_txd_t2c"
+          source="#d1e1009"
+          corresp="295">
+          <seg cert="9">
+            First, small and restricted
+            to this very use, a place
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="vrb_mj2_t2c"
+          source="#d1e1012 #d1e1015"
+          corresp="296 297">
+          <seg cert="9">
+            is selected; this they enclose with a narrow 
+          </seg>
+          <seg cert="7" ana="#met">
+            roof
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="dzt_jk2_t2c"
+          source="#d1e1012 #d1e1015"
+          corresp="297 298">
+          <seg cert="7" ana="#met">
+            of tiles 
+          </seg>
+          <seg cert="9">
+            and closely set walls; 
+            then away from the four
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="umy_jk2_t2c"
+          source="#d1e1015"
+          corresp="298">
+          <seg cert="9">
+            winds, 
+            add four windows with indirect light.
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="lkf_kk2_t2c"
+          source="#d1e1022 #d1e1025"
+          corresp="299 300">
+          <seg cert="9">
+            Next, a steer is sought, 
+            the horns on his two-year-old forehead
+          </seg>
+        </l> 
+        
+        
+        <l resp="#JL" xml:id="y44_kk2_t2c"
+          source="#d1e1022 #d1e1025"
+          corresp="299 300">
+          <seg cert="9">
+            just arching up; 
+            both his nostrils and 
+          </seg>
+          <seg cert="8" ana="#met">
+            his breathing mouth 
+          </seg>
+          <seg cert="9">
+            are blocked,
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="psw_2l2_t2c"
+          source="#d1e1028"
+          corresp="301">
+          <seg cert="9">
+            despite his mighty struggles, 
+            and when he is killed by blows,
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="f52_2l2_t2c"
+          source="#d1e1031"
+          corresp="302">
+          <seg cert="9">
+            his flesh is pounded through 
+            the intact hide until it breaks down.
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="uvn_2l2_t2c"
+          source="#d1e1034"
+          corresp="303">
+          <seg cert="9">
+            They leave him this way
+            in the enclosure and scatter broken
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="gyr_2l2_t2c"
+          source="#d1e1037"
+          corresp="304">
+          <seg cert="9">
+            twigs, thyme, and fresh-cut cassia 
+            beneath his flanks.
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="wcq_hl2_t2c"
+          source="#d1e1041"
+          corresp="305">
+          <seg cert="9">
+            This is done when
+          </seg> 
+          <seg cert="8" ana="#sem">
+            the West Wind
+          </seg> 
+          <seg cert="9">
+            first agitates the waves,
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="dnm_4l2_t2c"
+          source="#d1e1044"
+          corresp="306"
+          ana="#ojo">
+          <seg cert="9">
+            even before the meadows blush 
+            with spring colors, even
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="ycn_ql2_t2c"
+          source="#d1e1047"
+          corresp="307">
+          <seg cert="9">
+            before the chittering
+          </seg> 
+          <seg cert="7" ana="#add"
+            subana="#AdjP">
+            barn
+          </seg> 
+          <seg cert="9">
+            swallow hangs 
+            her nest on the beams.
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="ptr_ql2_t2c"
+          source="#d1e1050 d1e1053"
+          corresp="308 309">
+          <seg cert="9">
+            Meanwhile, the moisture stews, 
+          </seg>
+          <seg cert="9" source="#xz4_sgg_s2c">
+            warmed
+          </seg>
+          <seg cert="9">
+            in the softened
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="v5t_bm2_t2c"
+          source="#xz4_sgg_s2c #d1e1056"
+          corresp="309 310"
+          ana="#ojo">
+          <seg cert="9">
+            bones, and 
+          </seg>
+          <seg cert="9" ana="#sem">
+            —look!— miraculous creatures,
+          </seg> 
+          <seg cert="9">
+            at first
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="vrz_bm2_t2c"
+          source="#d1e1056"
+          corresp="310">
+          <seg cert="9">
+            without feet,
+          </seg> 
+          <seg cert="7" ana="#add" 
+            subana="#C">
+            but
+          </seg>
+          <seg cert="9">
+            soon, 
+            wings eagerly 
+          </seg>
+          <seg cert="8" ana="#sema">
+            buzzing,
+          </seg> 
+          <seg cert="9">
+            they
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="opd_cn2_t2c"
+          source="#d1e1060"
+          corresp="11">
+          <seg cert="9">
+            swarm together, 
+          </seg>
+          <seg cert="6" ana="#sem">
+            taking
+          </seg> 
+          <seg cert="9">
+            more and more
+          </seg> 
+          <seg cert="6" ana="#sem">
+            to
+          </seg> 
+          <seg cert="9">
+            the light air,
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="ykm_cn2_t2c"
+          source="#d1e1063"
+          corresp="312">
+          <seg cert="9">
+            until, like rain pouring 
+            from the clouds of summer,
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="nk3_l42_t2c"
+          source="#d1e1066"
+          corresp="313">
+          <seg cert="9">
+            they burst forth, 
+            or like arrows 
+            from a twanging bowstring,
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="ecx_nn2_t2c"
+          source="#d1e1069"
+          corresp="314">
+          <seg cert="9">
+            as when lightly armed Parthians 
+            first sally into battle.
+          </seg>
+        </l>
+        
+        <l resp="#JL" xml:id="nll_5p2_t2c"
+          source="#d1e1074"
+          corresp="315">
+          <seg cert="9">
+            What god —Muses, tell me— 
+            hammered out this skill for us?
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="fsr_5p2_t2c"
+          source="#d1e1078"
+          corresp="316">
+          <seg cert="9">
+            Whence rose this novel practice
+          </seg>
+          <seg cert="6" ana="#sem">
+            that caught our fancy?
+          </seg>
+        </l>
+        <!-- fin fragmento vv. 4.281-4.316 -->
+        <!-- ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        <!-- ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        <!-- ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        
+        
+        
+        <!-- ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!-- ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!-- ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!-- inicio fragmento vvv. 4.511-515 -->
+        <l resp="#JL" xml:id="kmr_ys5_r2c"
+          source="#d1e1706"
+          corresp="511">
+          <seg cert="7" ana="#rep">
+            He sang
+          </seg> 
+          <seg cert="9">
+            as the nightingale sings
+          </seg> 
+          <seg cert="7" ana="#sem">
+            from
+          </seg> 
+          <seg cert="9">
+            the shade
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="kq3_jt5_r2c"
+          source="#d1e1706 #d1e1709"
+          corresp="511 512">
+          <seg cert="9">
+            of a poplar lamenting 
+            her lost chicks that a hard-hearted
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="p3c_qt5_r2c"
+          source="#d1e1709 #d1e1712"
+          corresp="512 513">
+          <seg cert="9">
+            ploughboy,
+          </seg> 
+          <seg cert="5" ana="#sint">
+            spotting the nest,
+          </seg> 
+          <seg cert="8" ana="#sint">
+            has taken before they fledged;
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="j2t_wt5_r2c"
+          source="#d1e1712 #d1e1715"
+          corresp="513 514">
+          <seg cert="9">
+            she weeps all night and,
+            perched on a branch, repeats her sad
+          </seg>
+        </l>
+        
+        
+        <l resp="#JL" xml:id="ig2_yt5_r2c"
+          source="#d1e1717 #d1e1719"
+          corresp="514 515">
+          <seg cert="9">
+            song, filling 
+          </seg>
+          <seg cert="4" ana="#sem"
+            orig="loca">
+            the night
+          </seg>
+          <seg cert="9" xml:id="wws_l55_r2c"
+            orig="late loca... "
+            synch="#ztb_f55_r2c">
+            far and wide
+          </seg> 
+          <seg cert="9">
+            with her sorrowful plaint.
+          </seg>
+        </l>
+        <!-- fin fragmento  vv. 4.511-515 -->
+        <!--  ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        <!--  ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        <!--  ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+      </div>
+    </body>
+  </text>
+</TEI>

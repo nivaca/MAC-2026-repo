@@ -1,0 +1,247 @@
+\documentclass[12pt,
+              article,
+              oneside
+              ]{memoir}
+
+\usepackage{ifluatex}
+
+\ifluatex
+  \usepackage{fontspec}
+\fi
+
+\usepackage[%english,
+            %latin,
+            spanish, es-minimal, es-nolayout,
+            ]{babel} % el último es el principal
+
+\ifluatex
+% LuaLaTeX --------------------
+\defaultfontfeatures{Ligatures=TeX, Scale=MatchLowercase}
+% \setmainfont[Ligatures=Common,
+% Numbers=OldStyle,
+% SmallCapsFeatures = {LetterSpace=5.0},
+% % BoldFont = {LinLibertineOZ},
+% % SmallCapsFeatures={Renderer=Basic},
+% ]{LibertinusSerif}
+% % ]{Arno Pro}
+% % ]{Adobe Caslon Pro}
+% % ]{EBGaramond}
+% % ]{Palatino LTS td}
+% % ]{Palatino Linotype}
+% % ]{Adobe Garamond Pro}
+%
+\usepackage[medium]{junicodevf}
+%
+% \setsansfont{Libertinus Sans}
+\setmonofont[Scale=MatchLowercase]{DejaVu Sans Mono}
+% \setmonofont[Scale=MatchLowercase]{Libertinus Mono}
+% \setmonofont[Scale=MatchLowercase}]{Fira Code}
+\else
+% PDFLaTeX ---------------------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+% \usepackage[osf]{libertinus}
+\usepackage[medium]{junicode}
+% \usepackage[oldstylenums, nott]{kpfonts}
+% \usepackage[osf]{fbb}  % Bembo-Cardo
+% \usepackage[osf]{ETbb} % Tufte's Bembo
+% \usepackage[osf]{coelacanth}
+% \usepackage[p,osf]{baskervillef}
+% \usepackage[osf]{cochineal}
+% \usepackage[osf]{CormorantGaramond}
+% \usepackage[osf]{ebgaramond}
+% \usepackage[osf]{garamondx}
+% \usepackage[osf]{Baskervaldx}
+% \usepackage[osf]{newtxtext} % Times
+% \usepackage{cfr-lm} % Latin Modern with OSF
+% \usepackage{lmodern} % Latin Modern
+% \usepackage[scaled=0.95]{inconsolata}
+\usepackage[scaled=0.7]{DejaVuSansMono}
+\usepackage[scaled=0.9]{atkinson}
+% \usepackage[scaled=0.9]{roboto} 
+% \usepackage{josefin}
+% \usepackage[scaled=0.9]{FiraSans}
+% \usepackage{AlegreyaSans}
+% \usepackage[scaled=0.8]{DejaVuSans}
+\input glyphtounicode
+\pdfgentounicode=1
+\fi
+
+\usepackage[babel=true, verbose=false, tracking=true, expansion=true, protrusion=true, final, draft=false]{microtype}
+\SetTracking{ encoding = *, shape = sc }{ 30 }
+\SetTracking[context = notracking, ]{encoding = *}{0}
+
+\usepackage[autostyle=false, style=british]{csquotes}
+% \usepackage{latexcolors}
+
+\usepackage[svgnames]{xcolor}
+
+\ifluatex
+\usepackage{luacolor}
+\fi
+
+% \newcommand{\Rojo}{\color[HTML]{8B0000}}
+% \newcommand*{\rojo}[1]{\textcolor[HTML]{8B0000}{#1}}
+% \newcommand*{\rojoit}[1]{\textit{\textcolor[HTML]{8B0000}{#1}}}
+% \newcommand{\Azul}{\color{bluenivaca}}
+% \newcommand*{\azul}[1]{\textcolor{bluenivaca}{#1}}
+% \newcommand{\Verde}{\color{darkgreen}}
+% \newcommand*{\verde}[1]{\textcolor{darkgreen}{#1}}
+% \newcommand{\Amarillo}{\color{goldenpoppy}}
+% \newcommand*{\amarillo}[1]{\textcolor{goldenpoppy}{#1}}
+% \newcommand{\Morado}{\color{byzantium}}
+% \newcommand*{\morado}[1]{\textcolor{byzantium}{#1}}
+% \newcommand{\Naranja}{\color{orange}}
+% \newcommand*{\naranja}[1]{\textcolor{orange}{#1}}
+
+\usepackage[margin=3cm]{geometry}
+
+\usepackage{graphicx}
+
+% \usepackage[
+%   style=authoryear-comp,
+%   giveninits=true,
+%   uniquename=init,
+%   mincrossrefs=20,
+% ]{biblatex}
+% \addbibresource{}
+
+% \hyphenpenalty=10000%
+% \exhyphenpenalty=10000%
+% \baselineskip=18pt
+\righthyphenmin=62
+\lefthyphenmin=62
+\clubpenalty=9996
+\widowpenalty=9999
+\brokenpenalty=4991
+\predisplaypenalty=10000
+\postdisplaypenalty=1549
+\displaywidowpenalty=1602
+\parindent=0pt
+\fboxsep=2pt
+\frenchspacing
+\flushbottom
+\raggedbottom
+\midsloppy
+
+
+\renewcommand\thesection{\arabic{section}}
+\chapterstyle{reparticle}
+
+\usepackage{enumitem}
+\setlist{noitemsep, nosep}
+\setlist[description]{font=\itshape}
+
+\newcommand*{\elipsis}{\,.\,.\,.\,}
+\newcommand*{\elipsisb}{\textup{[\elipsis]}}
+
+\renewenvironment{quote}%
+ {\begin{list}{}%
+              {\setlength\rightmargin{0pt}%
+              \setlength\leftmargin{\parindent}}%
+  \item[]\small\ignorespaces}
+ {\unskip\end{list}}
+
+\setlength{\droptitle}{-2cm}
+% \title{\itshape\bfseries%
+%   *Title*}
+% \author{Nicolás Vaughan\\
+%   Universidad de los Andes, Bogotá\\
+%   \texttt{nicolasvaughan@proton.me}%
+%   %\texttt{n.vaughan@oxon.org}%
+%   }
+% \date{}
+
+
+% \usepackage{soul}
+\usepackage{tikz}
+
+\usetikzlibrary{decorations.pathreplacing}
+
+% \newcommand*{\bracebelow}[3][black]{%
+%   \tikz[remember picture,baseline=(start.base)]{%
+%     \node[inner sep=0pt, anchor=base] (start) {#2};
+%   }%
+%   \tikz[remember picture,overlay]{%
+%     \draw[decorate, decoration={brace, mirror, amplitude=6pt}, #1, line width=1pt]
+%       ([yshift=-2pt]start.south west) -- ([yshift=-2pt]start.south east)
+%       node[midway, below=4pt, text=#1, font=\tiny\sffamily] {#3};
+%   }%
+% }
+
+\newcommand*{\bracebelow}[2][black]{%
+  \tikz[remember picture,baseline=(start.base)]{%
+    \node[inner sep=0pt, anchor=base] (start) {#2};
+  }%
+  \tikz[remember picture,overlay]{%
+    \draw[decorate, decoration={brace, mirror, amplitude=6pt}, #1, line width=1pt]
+      ([yshift=-2pt]start.south west) -- ([yshift=-2pt]start.south east);
+  }%
+}
+
+\newcommand*{\circledtext}[1]{%
+  \hspace{2pt}%
+  \tikz[baseline=(char.base)]{
+    \node[draw=DarkOrange, fill=DarkOrange, circle, inner sep=1.5pt, text=black, font=\tiny\sffamily] (char) {#1};
+  }%
+  \hspace{1ex}%
+}
+
+% \newcommand*{\recttext}[1]{%
+%   \textcolor{DarkOrange}{%
+%     \rule{1em}{14.5pt}}%
+%     \hspace*{-0.8em}%
+%     \raisebox{4pt}{#1}%
+% }
+
+\usepackage{xcolor}
+
+% \newcommand{\breakablerule}[2]{%
+%   \leavevmode
+%   {\color{#1}%
+%    \leaders\hrule height\baselineskip\hskip #2 plus 0pt minus #2\relax}%
+% }
+
+% \definecolor{shade0}{RGB}{255, 51, 51}  
+% \definecolor{shade1}{RGB}{255, 102, 102}  
+% \definecolor{shade2}{RGB}{204, 51, 153}  
+% \definecolor{shade3}{RGB}{153, 51, 204} 
+% \definecolor{shade4}{RGB}{102, 51, 255} 
+% \definecolor{shade5}{RGB}{51, 51, 255} 
+% \definecolor{shade6}{RGB}{51, 102, 204}
+% \definecolor{shade7}{RGB}{51, 153, 153}
+% \definecolor{shade8}{RGB}{0, 102, 153}
+% \definecolor{shade9}{RGB}{0, 51, 153}
+
+% \newcommand*{\mydag}{\textsuperscript{\textdagger}}
+
+\newcommand*{\dottedunderline}[1]{%
+  \begin{tikzpicture}[baseline=(text.base)]
+    \node[inner sep=0pt] (text) {#1};
+    \draw[loosely dotted, line width=1.5pt, draw=red] ([yshift=-3pt]text.south west) -- ([yshift=-3pt]text.south east);
+  \end{tikzpicture}%
+}
+
+\newcommand*{\recttext}[2]{%
+  \tikz\node[fill=#1, line width=0pt, minimum width=\baselineskip, 
+  minimum height=.95\baselineskip, inner sep=0pt, text=black, font=\scriptsize\ttfamily\bfseries]{#2};%
+  \hspace{1pt}%
+}
+
+\newcommand*{\rectlow}{\recttext{red}{}}
+\newcommand*{\rectmed}{\recttext{orange}{}}
+\newcommand*{\recthigh}{\recttext{green}{}}
+
+
+\marginparmargin{left}
+
+% \definecolor{Link}{HTML}{408080}
+% \usepackage{hyperref}
+% \hypersetup{
+%   colorlinks=true,
+%   linkcolor=blue,
+%   filecolor=blue,
+%   citecolor = black,      
+%   urlcolor=Link,
+% }
+% \urlstyle{tt}

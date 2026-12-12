@@ -1,0 +1,781 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="schema/out/tei-nv-v.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="schema/out/tei-nv-v.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Georgics</title>
+        <author>Virgilio</author>
+        <editor role="translator" xml:id="PF">
+          Peter Fallon
+        </editor>
+      </titleStmt>
+      <publicationStmt>
+        <p>
+          <date>2025</date>
+        </p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct xml:id="MACOV2ed">
+          <monogr>
+            <author>
+              Virgilio
+            </author>
+            <author role="traductor">
+              Peter Fallon
+            </author>
+            <title>
+              Georgics
+            </title>
+            <imprint>
+              <pubPlace>Oxford</pubPlace>
+              <publisher>
+                Oxford University Press
+              </publisher>
+              <date>2005</date>
+            </imprint>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text xml:lang="en">
+    <body>
+      <div n="4">
+        
+        <!--  ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!--  ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!--  ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!-- inicio fragmento vv. 4.281-4.294 -->
+        <lg>
+          <!--. . . -->
+          <l resp="#PF"
+            xml:id="k3w_dfz_q2c"
+            source="#d1e956"
+            corresp="281">
+            <seg cert="6"
+              ana="#sint">
+              It can happen
+            </seg> 
+            <seg cert="9"
+              orig="subito"
+              source="#nmm_4qd_q2c">
+              in a flash
+            </seg> 
+            <seg cert="9">
+              that someone's stock completely fails
+            </seg>
+          </l>
+          
+          
+          <l resp="#PF"
+            xml:id="jqz_v2z_q2c"
+            source="#d1e959"
+            corresp="282">
+            <seg cert="9">
+              —and
+            </seg> 
+            <seg cert="7" ana="#sint">
+              he can see no way
+            </seg> 
+            <seg cert="8" ana="#sem">
+              to supplant it with new blood.
+            </seg>
+          </l>
+          
+          
+          <l resp="#PF"
+            xml:id="ypd_2fz_q2c"
+            source="#d1e962"
+            corresp="283">
+            <seg cert="9">
+              Time then to let you in
+            </seg> 
+            <seg cert="9">
+              on what that
+            </seg>
+            <seg cert="2"
+              ana="#add"
+              subana="#AdjP">
+              great
+            </seg> 
+            <seg cert="9">
+              Arcadian
+            </seg> 
+            <seg cert="7" ana="#semd">
+              keeper
+            </seg>
+          </l>
+          
+          
+          <l resp="#PF"
+            xml:id="ecj_x2z_q2c"
+            source="#d1e962 #d1e965"
+            corresp="283 284">
+            <seg cert="3" ana="#add" 
+              subana="#AdvP">
+              first
+            </seg> 
+            <seg cert="9">
+              discovered,
+            </seg>
+            <seg cert="4" 
+              ana="#add"
+              subana="#C">
+              that is
+            </seg>
+            <seg cert="9">
+              —this happened often—
+              that putrid blood
+            </seg>
+          </l>
+          
+          
+          <l resp="#PF"
+            xml:id="vq3_y2z_q2c"
+            source="#d1e965 #d1e968"
+            corresp="284 285">
+            <seg cert="9">
+              of
+            </seg> 
+            <seg cert="8" ana="#semd">
+              slaughtered
+            </seg>
+            <seg cert="8" ana="#sema">
+              cattle
+            </seg> 
+            <seg cert="9">
+              brought
+            </seg>
+            <seg cert="5" ana="#add"
+              subana="#AdjP">
+              new
+            </seg> 
+            <seg cert="8" ana="#met">
+              swarms
+            </seg>
+            <seg cert="9">
+              into being.
+            </seg>
+          </l>
+          
+          
+          <l resp="#PF"
+            xml:id="egm_y2z_q2c"
+            source="#d1e968 #d1e971"
+            corresp="285 286">
+            <seg cert="9">
+              Listen. I'll tell
+            </seg> 
+            <seg cert="9">
+              all from the root to bloom,
+            </seg>
+            <seg cert="7" ana="#add #met">
+              share all I've heard.
+            </seg>
+          </l>
+          
+          
+          <l resp="#PF"
+            xml:id="yhd_1fz_q2c"
+            source="#d1e975 #d1e978"
+            corresp="287 288">
+            <seg cert="9">
+              For where Pellaean people live
+            </seg>
+            <seg cert="7" ana="#met">
+              their happy lives
+            </seg>
+            <seg cert="9">
+              beside Canopus
+            </seg>
+            <seg cert="7" ana="#sem">
+              on 
+            </seg>
+            <seg cert="9">
+              the Nile
+            </seg>
+          </l>
+          
+          
+          <l resp="#PF"
+            xml:id="ufj_1fz_q2c"
+            source="#d1e978"
+            corresp="288">
+            <seg cert="9">
+              whose flowing waters form floodpools
+            </seg>
+            <gap cert="0"
+              quantity="3"
+              orig="circum... sua rura"
+              source="#srp_cq3_q2c"
+              ana="#PP"/> 
+          </l>
+          
+          
+          <l resp="#PF"
+            xml:id="ul4_1fz_q2c"
+            source="#d1e981"
+            corresp="289">
+            <seg cert="9">
+              on which
+            </seg> 
+            <seg cert="8" ana="#sem">
+              they do their rounds
+            </seg> 
+            <seg cert="9">
+              in
+            </seg> 
+            <seg cert="8" ana="#add #sem">
+              brightly
+            </seg> 
+            <seg cert="9">
+              painted pinnaces
+            </seg>
+          </l>
+          
+          
+          <l resp="#PF"
+            xml:id="nzr_1fz_q2c"
+            source="#d1e984"
+            corresp="290">
+            <seg cert="9">
+              and where
+            </seg> 
+            <seg cert="9" ana="#met">
+              the Persians,
+            </seg>
+            <seg cert="9" ana="#met">
+              race of archers,
+            </seg> 
+            <seg cert="6"
+              orig="urget"
+              source="#vmt_ynd_q2c">
+              crowd in close
+            </seg> 
+            <seg cert="9">
+              as neighbours,
+            </seg>
+          </l>
+          
+          
+          <l resp="#PF"
+            xml:id="yzw_1fz_q2c"
+            source="#d1e993"
+            corresp="292">
+            <seg cert="7">
+              and a tumbling torrent splits into its seven
+            </seg> 
+            <seg cert="5" ana="#met">
+              deltas—
+            </seg>
+          </l>
+          
+          
+          <l resp="#PF"
+            xml:id="o3b_bfz_q2c"
+            source="#d1e1000"
+            corresp="293">
+            <seg cert="9">
+              the river, which has travelled all the way
+            </seg> 
+            <seg cert="5" ana="#add"
+              subana="#PP">
+              from the land of
+            </seg> 
+            <seg cert="9">
+              sun-bronzed Ethiopians
+            </seg>
+          </l>
+          
+          
+          <l resp="#PF"
+            xml:id="epg_bfz_q2c"
+            source="#d1e987"
+            corresp="291">
+            <seg cert="9">
+              and which fertilizes
+            </seg> 
+            <seg cert="5" ana="#met">
+              fertile
+            </seg> 
+            <seg cert="9">
+              Egypt with 
+              dank sands
+            </seg>
+            <seg cert="6"
+              orig="omnis... regio">
+              —that's where
+            </seg>
+          </l>
+          
+          
+          <l resp="#PF"
+            xml:id="bbk_bfz_q2c"
+            source="#d1e1006"
+            corresp="294">
+            <seg cert="5">
+              the continued well-being
+            </seg>
+            <seg cert="2" ana="#add"
+              subana="#PP">
+              of the bees 
+            </seg>
+            <seg cert="9">
+              rests safe 
+              and surely on the skill
+            </seg> 
+            <seg cert="0" ana="#add"
+              subana="#S">
+              I've promised to describe.
+            </seg>
+          </l>
+        </lg>
+        
+        
+        <l resp="#PF" xml:id="w4d_2kj_s2c"
+          source="#d1e1009 #d1e1012"
+          corresp="295 296">
+          <seg cert="9" ana="#sint">
+            First they choose
+          </seg>
+            <seg cert="7" ana="#sem #rep">
+              an area, 
+            </seg>
+          <seg cert="9">
+          a place made smaller
+          for this very purpose,
+          </seg>
+        </l>
+        
+        
+        <l resp="#PF" xml:id="asv_qkj_s2c"
+          source="#d1e1012 #d1e1015"
+          corresp="296 297">
+          <seg cert="9">
+            enclosed with roof tiles 
+            and its walls pressed in.
+          </seg>
+        </l>
+        
+        
+        <l resp="#PF" xml:id="pbz_qkj_s2c"
+          source="#d1e1015 #d1e1018"
+          corresp="297 298">
+          <seg cert="9">
+            Then they add four apertures 
+            that face four
+          </seg>
+          <seg cert="7" ana="#sem">
+            quarters
+          </seg>
+        </l>
+        
+        
+        <l resp="#PF" xml:id="mc2_rkj_s2c"
+          source="#d1e1018"
+          corresp="298">
+          <seg cert="7" ana="#sem">
+            of the wind 
+          </seg>
+          <seg cert="9">
+            and admit a slanting light.
+          </seg>
+        </l>
+        
+        
+        <l resp="#PF" xml:id="fxl_f24_s2c"
+          source="#d1e1022 #d1e1025"
+          corresp="299 300">
+          <seg cert="9">
+            Then they'll pick a bull calf out, 
+            his two years' growth of horn 
+          </seg>
+          <seg cert="7" ana="#sem">
+            a crown upon his brow
+          </seg>
+        </l>
+        
+        
+        <l resp="#PF" xml:id="ssy_f24_s2c"
+          source="#d1e1025 d1e1028"
+          corresp="300 301">
+          <seg cert="9">
+            and plug his nostrils and, 
+            despite the fight he'll offer, 
+            put a stop to his breathing.
+          </seg>
+        </l>
+        
+        
+        <l resp="#PF" xml:id="gm4_g24_s2c"
+          source="#d1e10283 #d1e1031"
+          corresp="301 302">
+          <seg cert="9">
+            And when he's been 
+          </seg>            
+          <seg cert="6" ana="#sem">
+            assailed
+          </seg> 
+          <seg cert="9">
+            with blows,
+            and while his hide
+          </seg>
+        </l>
+        
+        
+        <l resp="#PF" xml:id="xzf_1f4_s2c"
+          source="#d1e1031"
+          corresp="302">
+          <seg cert="9">
+            is still unbroken,
+            they'll pummel to a pulp his flesh.
+          </seg>
+        </l>
+        
+        
+        <l resp="#PF" xml:id="nwl_1f4_s2c"
+          source="#Mark Robe"
+          corresp="303">
+          <seg cert="9">
+            That's how they leave him, 
+            shut away in that enclosure, 
+            beneath his ribcage
+          </seg>
+        </l>
+        
+        <l resp="#PF" xml:id="v1r_1f4_s2c"
+          source="#Daphne laureola"
+          corresp="304">
+          <seg cert="9">
+            piles of branches, 
+            thyme, 
+            and newly picked 
+          </seg>
+          <seg cert="8" ana="#sem" 
+            source="#dyq_z2g_s2c"
+            orig="casias">
+            spurge laurel.
+          </seg>
+          <note>
+            "spurge laurel": 
+            "Daphne laureola".
+          </note>
+        </l>
+        
+        
+        <l resp="#PF" xml:id="xlx_vwc_t2c"
+          source="#d1e1041"
+          corresp="305">
+          <seg cert="9">
+            All this proceeds while
+          </seg>
+          <seg cert="8" ana="#sem">
+            west winds
+          </seg>
+          <seg cert="9">
+            first 
+          </seg>
+          <seg cert="7" ana="#sem">
+            play 
+          </seg>
+          <seg cert="9">
+            on the waves,
+          </seg>
+        </l>
+        
+        
+        <l resp="#PF" xml:id="dzd_z34_s2c"
+          source="#d1e1044"
+          corresp="306"
+          ana="#ojo">
+          <seg cert="9">
+            before 
+          </seg>
+          <seg cert="3" ana="#add"
+            subana="#NP">
+            spring 
+          </seg>
+          <seg cert="7" ana="#sem">
+            restores 
+            a flush of colour to the face 
+            of fields,
+          </seg>
+        </l>
+        
+        
+        <l resp="#PF" xml:id="wvq_z34_s2c"
+          source="#d1e1044 #d1e1047"
+          corresp="306 307">
+          <seg cert="9">
+            before the chattering swallow 
+            attaches her nest to the rafters.
+          </seg>
+        </l>
+        
+        
+        <l resp="#PF" xml:id="xrq_1yc_t2c"
+          source="#d1e1050 #d1e1053"
+          corresp="308 309"
+          ana="#ojo">
+          <seg cert="9">
+            Meanwhile, the bullock's tender bones 
+            begin to heat
+          </seg>
+          <seg cert="5" ana="#add"
+            subana="#VP">
+            and ferment
+          </seg>
+          <note>
+            PF vierte "aestuat" en dos verbos:
+            "heat" y "ferment".
+          </note>
+        </l>
+        
+        
+        <l resp="#PF" xml:id="llz_1yc_t2c"
+          source="#d1e1053"
+          corresp="309">
+          <seg cert="9">
+            and astonishing to see strange animals 
+          </seg>
+          <seg cert="5" ana="#add"
+            subana="#VP">
+            appear,
+          </seg>
+        </l>
+        
+        
+        <l resp="#PF" xml:id="pyq_lzc_t2c"
+          source="#d1e1056 #d1e1060"
+          corresp="310 311">
+          <seg cert="9">
+            with, at first, no feet to speak of, 
+            then with 
+          </seg>
+          <seg cert="8" ana="#met">
+            wings
+          </seg>
+          <seg cert="9">
+            whirring,
+          </seg>
+        </l>
+        
+        
+        <l resp="#PF" xml:id="pgy_lzc_t2c"
+          source="#d1e1060"
+          corresp="311">
+          <seg cert="9">
+            as they mill around 
+            on their play flights, 
+          </seg>
+          <seg cert="7" ana="#sem"
+            orig="-que magis magis"
+            source="#wwg_llg_s2c">
+            first here, then there,
+          </seg>
+        </l>
+        
+        
+        <l resp="#PF" xml:id="w4d_mzc_t2c"
+          source="#d1e1063"
+          corresp="312">
+          <gap ana="#C" cert="5"
+            quantity="1"
+            source="#a41_11d_t2c"
+            orig="donec"/>
+          <seg cert="9">
+            and then 
+          </seg>
+          <seg cert="7" ana="#sem">
+            spill out 
+          </seg>
+          <seg cert="9">
+            like
+          </seg>
+          <seg cert="8" ana="#sem">
+            heavy showers
+          </seg>
+          <seg cert="9">
+            poured from summer clouds,
+          </seg>
+        </l>
+        
+        
+        <l resp="#PF" xml:id="yk1_rbd_t2c"
+          source="#d1e1066 #d1e1069"
+          corresp="313 314">
+          <seg cert="9">
+            or like those arrows 
+            the lightly armed Parthians 
+          </seg>
+          <seg cert="5" ana="#add" 
+            subana="#VP">
+            unleash 
+          </seg>
+          <seg cert="7" ana="#met">
+            from bows
+          </seg>
+        </l>
+        
+        
+        <l resp="#PF" xml:id="wtg_3bd_t2c"
+          source="#d1e1069"
+          corresp="314">
+          <seg cert="9">
+            to strike the first 
+          </seg>
+          <seg cert="8" ana="#sem">
+            blows 
+          </seg>
+          <seg cert="9" ana="#sem">
+            in battle.
+          </seg>
+        </l>
+        
+        
+        <l resp="#PF" xml:id="wfr_3bd_t2c"
+          source="#d1e1074"
+          corresp="315">
+          <!-- Quid deus... musae...-->
+          <seg cert="9">
+            O Muses, 
+          </seg>
+          <seg cert="7">
+            say 
+          </seg>
+          <seg cert="9">
+            what god was it
+          </seg>
+        </l>
+        
+        
+        <l resp="#PF" xml:id="d5v_3bd_t2c"
+          source="#d1e1074 d1e1078"
+          corresp="315 316">
+          <seg cert="9">
+            <!--...hanc... 
+              quis nobis extudit artem?-->
+            who 
+          </seg>
+            <seg cert="8" ana="#met"
+              orig="hanc artem">
+              with this miracle
+            </seg> 
+            <seg cert="8"
+              orig="ingressus/cepit(?)">
+              advanced
+            </seg>
+          <seg cert="7" ana="#sem"
+              orig="hominum experientia">
+              the minds of men
+            </seg>
+          <seg cert="9">?</seg>
+          <!--Unde nova ingressus hominum 
+            experientia cepit?-->
+          <gap cert="3"
+            quantity="4"
+            source="#d1e1078"
+            ana="#S"/>
+        </l>
+        
+        
+        <!-- fin fragmento vv. 4.281-4.316 -->
+        <!-- ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        <!-- ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        <!-- ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        
+        
+        
+        <!-- ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!-- ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!-- ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!-- inicio fragmento vvv. 4.511-515 -->
+        <l resp="#FP" xml:id="zj1_zzt_r2c"
+          source="#d1e1706"
+          corresp="511">
+          <seg cert="9">
+            just as a nightingale will sorrow
+          </seg>
+          <gap ana="#AdjP"
+            quantity="1"
+            orig="maerens"
+            source="#dds_sjf_p2c"
+            cert="0"/> 
+          <seg cert="9">
+            under poplar shade
+          </seg>
+        </l>
+        
+        
+        <l resp="#FP" xml:id="gpk_115_r2c"
+          source="#d1e1709"
+          corresp="512">
+          <seg cert="9">
+            for her lost brood which some brute 
+            ploughboy spotted
+          </seg>
+        </l>
+        
+        
+        <l resp="#FP" xml:id="a34_115_r2c"
+          source="#d1e1712"
+          corresp="513">
+          <seg cert="9">
+            and pilfered from the nest, 
+            though it was not yet fledged.
+          </seg>
+        </l>
+        
+        
+        <l resp="#FP" xml:id="f2t_115_r2c"
+          source="#d1e1715"
+          corresp="514">
+          <seg cert="9">
+            That
+          </seg>
+          <seg cert="4" ana="#add #rep" 
+            subana="#NP">
+            bird
+          </seg> 
+          <seg cert="3" ana="#add" 
+            subana="#AdvP">
+            still
+          </seg> 
+          <seg cert="9">
+            weeps by night and,
+            perched in a tree, repeats
+          </seg>
+        </l>
+        
+        
+        <l resp="#FP" xml:id="ocx_115_r2c"
+          source="#d1e1719"
+          corresp="515">
+          <seg cert="9"
+            orig="miserabile carmen">
+            her plaintive keen,
+          </seg> 
+          <seg cert="9"
+            orig="implet">
+            filling
+          </seg>
+          <seg xml:id="ztb_f55_r2c" cert="9"
+            orig="late loca... "
+            synch="#wws_l55_r2c">
+            far and wide
+          </seg>
+          <seg cert="8" ana="#sem"
+            orig="maestis questibus">
+            with the ache of her heartbreak
+          </seg>
+        </l>
+        <!-- fin fragmento  vv. 4.511-515 -->
+        <!--  ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        <!--  ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        <!--  ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+      </div>
+    </body>
+  </text>
+</TEI>

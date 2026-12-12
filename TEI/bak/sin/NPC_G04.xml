@@ -1,0 +1,968 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="schema/out/tei-nv-v.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="schema/out/tei-nv-v.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"
+  xmlns:xi="http://www.w3.org/2001/XInclude">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Geórgicas, l. 4</title>
+        <author>Virgilio</author>
+        <editor role="translator" xml:id="NPC">
+          Norberto Pérez de Camino
+        </editor>
+      </titleStmt>
+      <publicationStmt>
+        <p>
+          Editado por 
+          <persName xml:id="NVC">
+            Nicolás Vaughan
+          </persName>
+          para edición electrónica
+          <date>2025</date>.
+        </p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct xml:id="MACOV2ed">
+          <monogr>
+            <author>
+              Virgilio
+            </author>
+            <author role="traductor">
+              Norberto Pérez de Camino
+            </author>
+            <title xml:lang="es">
+              Las Geórgicas de Virgilio,
+              traducidas en octavas reales por
+              Don Norberto Pérez de Camino,
+              y seguidas de un 
+              Arte poética
+              original del mismo autor.
+              Ilustradas ambas con numerosas
+              y eruditas notas
+              y precedidas de un prólogo
+              escrito por el excmo. señor
+              D. Manuel Alonzo Martínez
+            </title>
+            <imprint>
+              <pubPlace>Santander (España)</pubPlace>
+              <publisher>
+                Imprenta de J. M. Martínez
+              </publisher>
+              <date>1876</date>
+            </imprint>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <!--  <StandOff> -->
+<!--  <xi:include href="atributos.xml" parse="xml" />-->
+  <!--  </StandOff> --> 
+  <text xml:lang="es">
+    <body>
+      <div>
+        <pb ed="#NPCGV" n="212"/>
+        
+        <!--  ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!--  ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!--  ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!-- inicio fragmento vv. 4.281-4.294 -->
+        
+        <lg>
+          <l resp="#NPC" xml:id="jqk_mq4_q2c" source="#d1e956"
+            corresp="281">
+            <seg cert="9">
+              Si, con todo, tu
+            </seg> 
+            <seg cert="5" ana="#sema">
+              enjambre
+            </seg> 
+            <seg cert="9">
+              muere entero,
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="blm_mq4_q2c" source="#d1e959"
+            corresp="282">
+            <seg cert="5" ana="#sem">
+              Y viudo ves y yermo su aposento,
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="ojm_nq4_q2c" 
+            source="#d1e962 #d1e965"
+            corresp="283 4.284">
+            <seg cert="3" ana="#sem" 
+              select="tempus et ... pandere"
+              source="#b1p_1vy_q2c #gvt_grd_q2c #zhn_bvy_q2c">
+              Decirte debo aquí,
+            </seg>
+            <seg cert="5" ana="#semd">
+              del ganadero
+            </seg>
+          </l>
+          
+          <l resp="#NPC" xml:id="j1y_nq4_q2c" source="#d1e962"
+            corresp="283">
+            <seg cert="0"
+              ana="#add"
+              subana="#AdjP">
+              Que honró
+            </seg> 
+            <seg cert="9">
+              la Arcadia,
+            </seg>
+            <seg cert="5" ana="#sint">
+              el memorable 
+              <choice>
+                <orig>invénto</orig>
+                <reg>invento</reg>
+              </choice>;
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="wkc_4q4_q2c" source="#d1e965"
+            corresp="284">
+            <seg cert="9">
+              Y cómo, del
+            </seg> 
+            <seg cert="9" ana="#sint">
+              cadáver de un ternero,
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="qsf_4q4_q2c" source="#d1e968"
+            corresp="285">
+            <gap quantity="2"
+              ana="#NP"
+              cert="0"
+              source="#gnd_j54_q2c #jfk_j54_q2c"
+              orig="insincerus... cruor"/> 
+            <seg cert="4">
+              <choice>
+                <orig>Vénse</orig>
+                <reg>Vense</reg>
+              </choice>
+            </seg> 
+            <seg cert="6" ana="#met">
+              enjambres
+            </seg> 
+            <seg cert="7">
+              nacer.
+            </seg> 
+            <seg xml:id="mvz_x54_q2c" 
+              cert="0" 
+              ana="#add"
+              subana="#AdjP"
+              synch="#mpk_1v4_q2c">
+              De este portento,
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="vz3_4q4_q2c" source="#d1e971"
+            corresp="286">
+            <seg cert="6" ana="#sem">
+              Recordando su origen y su historia,
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="ukm_4q4_q2c" source="#d1e971"
+            corresp="286">
+            <seg cert="8">
+              Celebrarán
+            </seg> 
+            <seg cert="6" 
+              ana="#sem">
+              mis versos la alta gloria.
+            </seg>
+          </l>
+        </lg>
+        
+        
+        <lg>
+          <l resp="#NPC" xml:id="wqq_4q4_q2c" source="#d1e975"
+            corresp="287">
+            <gap cert="8"
+              source="#szn_vrw_q2c"
+              ana="#C"
+              quantity="1"
+              orig="nam"/> 
+            <seg cert="9">
+              Las gentes de Canope bienhadadas,
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="ikv_4q4_q2c" source="#d1e978"
+            corresp="288">
+            <seg cert="9">
+              Que habitan entre el Nilo desbordado
+            </seg>
+            <gap cert="0"
+              quantity="1"
+              source="#nmn_1q3_q2c"
+              ana="#AdjP"
+              orig="stagnantem"/> 
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="rw1_pq4_q2c" source="#d1e981"
+            corresp="289">
+            <seg cert="8" ana="#sint">
+              Y hacen 
+              <choice>
+                <orig>vogar</orig>
+                <reg>bogar</reg>
+              </choice>
+              sobre él 
+            </seg> 
+            <seg cert="9">
+              naves pintadas,
+            </seg>
+          </l>
+          
+          <!--
+            290: quaque pharetratae...
+            291: et viridem...
+            292: et diversa...
+            293: usque..
+            294: omnis in hac...
+            
+            Orden de NP: 290, 291, 293, 292
+          -->
+          
+          <l resp="#NPC" xml:id="ecf_pq4_q2c" source="#d1e984"
+            corresp="290">
+            <seg cert="8" ana="#sem">
+              Tocando
+            </seg>
+            <seg cert="9" ana="#sint">
+              al Persa
+            </seg>
+            <seg cert="9" ana="#sem">
+              de 
+              <choice>
+                <orig>carcax</orig>
+                <reg>carcaj</reg>
+              </choice> 
+              armado;
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="mkk_pq4_q2c" source="#d1e987"
+            corresp="291">
+            <gap cert="0"
+              quantity="3"
+              source="#alm_rxy_q2c"
+              orig="et viridem Aegyptum"
+              ana="#NP"/> 
+            <seg cert="4">
+              Que ven
+            </seg> 
+            <seg cert="9">
+              por las arenas atezadas
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="inq_pq4_q2c" source="#d1e987"
+            corresp="291">
+            <seg cert="8">
+              De este 
+              <choice>
+                <orig>rio</orig>
+                <reg>río</reg>
+              </choice> 
+              su suelo fecundado;
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="uk5_pq4_q2c" source="#d1e1000"
+            corresp="293">
+            <seg cert="3"
+              orig="usque coloratis amnis devexus ab Indis"
+              source="#d1e1000">
+              De este 
+              <choice>
+                <orig>rio</orig>
+                <reg>río</reg>
+              </choice> 
+              que 
+              <choice>
+                <orig>á</orig>
+                <reg>a</reg>
+              </choice> 
+              <choice>
+                <orig>Etiópia</orig>
+                <reg>Etiopía</reg>
+              </choice> 
+              debe el 
+              <choice>
+                <orig>dia</orig>
+                <reg>día</reg>
+              </choice>,
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="sqx_pq4_q2c" source="#d1e993"
+            corresp="292">
+            <seg cert="9">
+              Y al mar por siete bocas 
+              su agua envía:
+            </seg>
+          </l>
+        </lg>
+        
+        
+        <lg>
+          <l resp="#NPC" xml:id="pmb_qq4_q2c" 
+            source="#d1e1006"
+            corresp="294">
+            <seg cert="5">
+              Todas
+            </seg> 
+            <seg cert="6">
+              dicen de este arte la potencia.
+            </seg>
+          </l>
+        </lg>
+        
+        
+        <lg>
+          <l resp="#NPC" xml:id="etk_sqg_s2c" 
+            source="#d1e1009"
+            corresp="295">  
+            <gap cert="1"
+              quantity="1"
+              source="#zhr_hqg_s2c"
+              ana="#AdvP"
+              orig="primum"
+            />
+            <!-- de pronto "primum" 
+              está incluido en "usus"??? -->
+            <seg cert="7" ana="#sem">
+              Toma 
+            </seg>
+            <seg cert="9">
+              estrecho lugar para este
+            </seg> 
+            <seg cert="6" ana="#sem"
+              source="#hwn_bdl_t2c"
+              orig="usus">
+              intento
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="cg2_tqg_s2c" 
+            source="#d1e1012"
+            corresp="296">
+            <seg cert="9">
+              Dó, só un techo
+            </seg>
+            <seg cert="0" 
+              ana="#add"
+              subana="#AdjP">
+              que evite la inclemencia,
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="z5n_tqg_s2c" 
+            source="#d1e1012"
+            corresp="296">
+            <seg cert="9">
+              Angosto
+            </seg> 
+            <seg cert="0"
+              ana="#add"
+              subana="#S">
+              elevarás un aposento.
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="nz5_tqg_s2c" 
+            source="#d1e1015"
+            corresp="297">
+            <seg cert="9">
+              Cuatro puertas,
+            </seg> 
+            <seg cert="5" ana="#sem">
+              que habrán correspondencia
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="jcc_5qg_s2c" 
+            source="#d1e1015"
+            corresp="297">
+            <seg cert="3" 
+              ana="#add"
+              subana="#AdvP">
+              Con los puntos dó nace el raudo viento,
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="hsf_5qg_s2c" 
+            source="#d1e1015 d1e1018"
+            corresp="297 298">
+            <seg cert="9">
+              Abrirás
+            </seg> 
+            <seg cert="7" ana="#sem">
+              en la cuádruple fachada,
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="x4l_5qg_s2c" 
+            source="#d1e1018"
+            corresp="298">
+            <seg cert="9">
+              Y darán á la luz oblícua entrada,
+            </seg>
+          </l>
+        </lg>
+        
+        
+        <lg>
+          <l resp="#NPC" xml:id="kzp_5qg_s2c" 
+            source="#d1e1022"
+            corresp="299">
+            <gap cert="7"
+              source="#o4m_xzf_s2c"
+              ana="#C"
+              quantity="1"
+              orig="tum"/> 
+            <seg cert="7" source="#sem">
+              Lleva allí
+            </seg> 
+            <seg cert="9">
+              de dos años un ternero;
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="hnv_5qg_s2c" 
+            source="#d1e1022"
+            corresp="299">
+            <seg cert="9">
+              Ya retorcidos cuernos
+            </seg>
+            <seg cert="7" ana="#sem">
+              ostentando;
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="m1b_vqg_s2c" 
+            source="#d1e1028"
+            corresp="301">
+            <seg cert="6" ana="#sem">
+              Ahógale al punto,
+            </seg> 
+            <seg cert="9">
+              aunque resista fiero,
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="rkf_vqg_s2c" 
+            source="#d1e1025"
+            corresp="300">
+            <seg cert="9">
+              La boca
+            </seg> 
+            <gap cert="0"
+              source="#d4s_msg_s2c"
+              ana="#NP"
+              quantity="1"
+              orig="spiritus"/> 
+            <seg cert="9">
+              y las narices le cerrando.
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="szl_vqg_s2c" 
+            source="#d1e1025"
+            corresp="300">
+            <seg cert="0" 
+              ana="#add"
+              subana="#AdvP">
+              Cuando exhale su aliento postrimero,
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="jvq_vqg_s2c" 
+            source="#d1e1031"
+            corresp="302">
+            <seg cert="9">
+              Bate su piel,
+            </seg> 
+            <gap cert="0"
+              source="#h23_xsg_s2c"
+              ana="#AdjP"
+              quantity="1"
+              orig="integram"/> 
+            <seg cert="6" ana="#sema"
+              orig="viscera"
+              source="#gqq_ctg_s2c">
+              sus carnes
+            </seg>
+            <seg cert="9">
+              macerando,
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="bjv_vqg_s2c" 
+            source="#d1e1034 #d1e1037"
+            corresp="303 304">
+            <seg cert="9">
+              Y déjale
+            </seg> 
+            <seg cert="9" ana="#sema">
+              cubierto de verdura,
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="ub1_wqg_s2c" 
+            source="#d1e1037"
+            corresp="304">
+            <seg cert="9">
+              de casia y de tomillo en su clausura.
+            </seg>
+          </l>
+        </lg>
+        
+        
+        <lg>
+          <l resp="#NPC" xml:id="u3f_wqg_s2c" 
+            source="#d1e1041"
+            corresp="305">
+            <seg cert="7" ana="#sem">
+              Esto harás
+            </seg>
+            <gap cert="0"
+              source="#dh4_3lb_s2c"
+              ana="#AdvP"
+              quantity="1"
+              orig="primum"/> 
+            <seg cert="9">
+              cuando
+            </seg>
+            <seg cert="3" 
+              ana="#add"
+              subana="#NP">
+              el aura placentera
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="vzk_wqg_s2c" 
+            source="#d1e1041"
+            corresp="305">
+            <seg cert="9">
+              Del céfiro
+            </seg>
+            <seg cert="6"
+              ana="#sem"
+              subana="#VP">
+              desata la corriente;
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="h44_wqg_s2c" 
+            source="#d1e1044"
+            corresp="306"
+            ana="#ojo">
+            <seg cert="9">
+              Antes que brille roja la pradera,
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="ujs_wqg_s2c" 
+            source="#d1e1044 d1e1047"
+            corresp="306 307">
+            <seg cert="9">
+              Y que suspenda el nido
+            </seg>
+            <seg cert="0" 
+              ana="#add"
+              subana="#PP">
+              al eminente
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="hxw_wqg_s2c" 
+            source="#d1e1047"
+            corresp="307">
+            <seg cert="9">
+              Techo la golondrina picotera.
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="aw1_xqg_s2c" 
+            source="#d1e1050"
+            corresp="308">
+            <seg cert="3"
+              ana="#add"
+              subana="#NP">
+              El cadáver
+            </seg>
+            <seg cert="5" ana="#sem"
+              source="#vt5_gvg_s2c"
+              orig="interea">
+              al fin
+            </seg> 
+            <seg cert="5" ana="#sem"
+              orig="aestuat"
+              source="#xz4_sgg_s2c">
+              fermentó 
+              ardiente
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="off_xqg_s2c" 
+            source="#d1e1031"
+            corresp="302">
+            <seg cert="9">
+              Y rotas sus entrañas
+            </seg> 
+            <seg cert="0" 
+              ana="#add" 
+              subana="#I">
+              ¡oh portento!
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="ugj_xqg_s2c" 
+            source="#d1e1053 #d1e1060"
+            corresp="309 311">
+            <seg cert="9">
+              Te ofrecen 
+            </seg>
+            <seg cert="9">
+              de un enjambre el nacimiento.
+            </seg>
+          </l>
+        </lg>
+        
+        
+        <lg>
+          <l resp="#NPC" xml:id="oqn_xqg_s2c" 
+            source="#d1e1056"
+            corresp="310">
+            <seg cert="9">
+              Al principio sin 
+              <choice>
+                <orig>piés</orig>
+                <reg>pies</reg>
+              </choice>
+            </seg> 
+            <seg cert="0" 
+              ana="#add"
+              subana="#AdjP">
+              torpe
+            </seg> 
+            <seg cert="9">
+              se agita,
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="fhr_xqg_s2c" 
+            source="#d1e1056"
+            corresp="310">
+            <seg cert="9">
+              Mas pronto
+            </seg> 
+            <seg cert="5" ana="#sem"
+              orig="stridentia"
+              source="#idv_nwg_s2c">
+              susurrante 
+            </seg>
+            <seg cert="8" ana="#met">
+              el ala 
+            </seg>
+            <seg cert="3" 
+              ana="#add"
+              subana="#VP">
+              mueve,
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="ctw_xqg_s2c" 
+            source="#d1e1056"
+            corresp="310">
+            <seg cert="0" 
+              ana="#add"
+              subana="#S">
+              Cruza entre sí, sus fuerzas ejercita,
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="dd1_yqg_s2c" 
+            source="#d1e1060"
+            corresp="311">
+            <seg cert="7" ana="#sem">
+              Y á medir el espacio al fin se atreve,
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="kcf_yqg_s2c" 
+            source="#d1e1063 #d1e1066"
+            corresp="312 313">
+            <gap cert="0" source="#d1e1063" 
+              ana="#S"
+              quantity="6"
+            orig="donec, ut aestivis effusus nubibus imber"/>
+            <seg cert="2" 
+              ana="#add" 
+              subana="#AdjP">
+              Espeso
+            </seg> 
+            <seg cert="9">
+              cual los dardos que
+            </seg> 
+            <seg cert="7" ana="#sem"
+              orig="Parthi"
+              source="#scw_myg_s2c">
+              el Escita
+            </seg>
+            <note>
+              Falta todo el v.312.
+            </note>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="wq3_yqg_s2c" 
+            source="#d1e1069"
+            corresp="314">
+            <seg cert="9">
+              En su primer ataque lanza leve,
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="edn_yqg_s2c" 
+            source="#d1e1063"
+            corresp="312">
+            <seg cert="7" ana="#met">
+              O como gotas de agua que
+            </seg>
+            <seg cert="5"
+              source="#zn1_gb3_s2c"
+              orig="aestivis">
+              inflamada
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="bkr_yqg_s2c" 
+            source="#d1e1063"
+            corresp="312">
+            <seg cert="9">
+              Nube despide en lluvia desgajada.
+            </seg>
+          </l>
+        </lg>
+        
+        
+        <lg>
+          <l resp="#NPC" xml:id="n2w_pq3_s2c" 
+            source="#d1e1074"
+            corresp="315">
+            <seg cert="8" ana="#sint">
+              Musa, 
+            </seg>
+            <seg cert="7" ana="#add" 
+              subana="#VP">
+              <choice>
+                <orig>díme</orig>
+                <reg>dime</reg>
+              </choice> 
+            </seg>
+            <seg cert="9">
+              qué 
+              <choice>
+                <orig>númen</orig>
+                <reg>numen</reg>
+              </choice> 
+              esta ciencia
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="f3l_4z3_s2c" 
+            source="#d1e1074"
+            corresp="315">
+            <seg cert="5" ana="#sem">
+              Al mundo reveló, y á sus serenas
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="on4_4k3_s2c" 
+            source="#d1e1078"
+            corresp="316">
+            <seg cert="5" ana="#sem">
+              Dichas quién nos guió con su experiencia?
+            </seg>
+          </l>
+        </lg>
+        <!-- fin fragmento vv. 4.281-4.316 -->
+        <!-- ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        <!-- ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        <!-- ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        
+        
+        
+        <!-- ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!-- ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!-- ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ -->
+        <!-- inicio fragmento vv. 4.511-515 -->
+        
+        <lg>
+          <!-- . . . -->
+          <l resp="#NPC" xml:id="dlm_yzy_q2c" source="#d1e1706"
+            corresp="511">
+            <seg cert="9">
+              Tal llora
+            </seg> 
+            <gap cert="0"
+              orig="maerens"
+              quantity="1"
+              source="#dds_sjf_p2c"
+              ana="#NP"/> 
+            <seg cert="9">
+              el ruiseñor
+            </seg> 
+            <seg cert="5" ana="#sem">
+              en
+            </seg>
+            <seg cert="9">
+              selva umbría
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="n2b_b1z_q2c" 
+            source="#r4f_zjf_p2c"
+            corresp="512">
+            <seg cert="9">
+              Los perdidos hijuelos,
+            </seg>
+            <seg cert="9">
+              que del nido
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="osl_zzy_q2c"
+            source="#d1e1709"
+            corresp="512">
+            <seg cert="9">
+              Duro 
+              <choice>
+                <orig>gañan</orig>
+                <reg>gañán</reg>
+              </choice>
+            </seg> 
+            <seg cert="9">
+              implumes
+            </seg> 
+            <seg cert="6" 
+              ana="#add"
+              subana="#AdvP">
+              <choice>
+                <orig>todavia</orig>
+                <reg>todavía</reg>
+              </choice>
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="nfd_11z_q2c" source="#d1e1712"
+            corresp="513">
+            <seg cert="9">
+              Le arrebató.
+            </seg> 
+            <seg cert="7" ana="#met"
+              orig="sendens"
+              source="#jl3_g4f_p2c">
+              En la rama suspendido
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="wfj_11z_q2c" source="#d1e1715"
+            corresp="514">
+            <seg cert="6" ana="#semd">
+              canta 
+            </seg>
+            <seg cert="9">
+              la noche
+            </seg>
+            <seg cert="6" ana="#add" 
+              subana="#AdjP">
+              entera,
+            </seg>
+            <seg cert="7" ana="#sem">
+              y de su pena
+            </seg>
+          </l>
+          
+          
+          <l resp="#NPC" xml:id="gc4_11z_q2c" source="#d1e1719"
+            corresp="515">
+            <seg cert="6" ana="#semd"
+              orig="late loca">
+              Los montes y los valles
+            </seg> 
+            <seg cert="7" ana="#sint">
+              triste
+            </seg>
+            <seg cert="9">
+              llena.
+            </seg>
+            <note>
+              V: "maestis quaestibus implet
+              (con sus tristes quejidos llena)"
+              → 
+              NP: "triste llena de su pena"
+            </note>
+          </l>
+        </lg>
+        <!-- fin fragmento  vv. 4.511-515 -->
+        <!--  ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        <!--  ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+        <!--  ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ -->
+      </div>
+    </body>
+  </text>
+</TEI>
